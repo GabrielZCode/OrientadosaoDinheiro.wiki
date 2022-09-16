@@ -1,1 +1,1 @@
-![ClassDiagram1](https://user-images.githubusercontent.com/100534684/188342465-c900130e-04ab-4831-bcd2-1d506da7b52b.jpg)
+![diagramaClasseDominio](https://user-images.githubusercontent.com/54085307/190535973-d8bbee01-9697-4843-8750-36aa90f0181f.PNG)
