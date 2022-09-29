@@ -1,1 +1,1 @@
-[Diagrama de Casos de Uso.pdf](https://github.com/GabrielZCode/OrientadosaoDinheiro/files/9679012/Diagrama.de.Casos.de.Uso.pdf)
+![Diagrama de Casos de Uso](https://user-images.githubusercontent.com/86977092/193139730-768c919c-9519-44a2-aaa7-ce3c544ff8fe.png)
