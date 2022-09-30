@@ -6,6 +6,6 @@ Apesar de o prestador de serviços ser completamente generalizado e fazer todas 
 
 O usuario descreve o serviço que precisa apos achar um prestador de serviços , e o serviço a ser realizado não é definido ou regulamentado pelo app, fica de total responsabilidade do usuario solicitar, e do prestador de serviços aceitar.
 
-O valor é pago pelo app e é determinado pelas horas de serviço, gorjeta é possível mas opcional. 
+O valor é pago pelo app e é determinado pelas horas de serviço.
 
 O fluxo de trabalho vai ser determinado pelo diagrama de atividades.
