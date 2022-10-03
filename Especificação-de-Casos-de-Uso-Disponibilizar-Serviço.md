@@ -1,0 +1,1 @@
+[Especificacao_CasoDeUso_DisponibilizarServico.pdf](https://github.com/GabrielZCode/OrientadosaoDinheiro/files/9693844/Especificacao_CasoDeUso_DisponibilizarServico.pdf)
