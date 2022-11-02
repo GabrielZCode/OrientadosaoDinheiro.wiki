@@ -1,1 +1,2 @@
-![DiagramaSequenciaSolicitarAfiliacao](https://user-images.githubusercontent.com/100534684/198916571-c89eb1cf-3a12-4697-b7ca-8fe2f51c369b.jpg)
+
+![Diagrama_Sequencia_Solicitar_Afiliacao](https://user-images.githubusercontent.com/100534684/199613285-d1d6dabf-2257-46c0-9bb9-149b5ac2b723.jpg)
